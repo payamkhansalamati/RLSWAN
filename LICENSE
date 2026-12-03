@@ -19,3 +19,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Note on Media Assets:
+The MIT License above applies exclusively to the source code and text documentation in this repository. All video, audio, and image files (including the README demo video) are excluded from the MIT License and are Copyright (c) [Year] [Your Name/Organization], All Rights Reserved. [Audio generated with elevenlabs.io.]
